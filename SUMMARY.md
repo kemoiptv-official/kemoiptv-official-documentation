@@ -6,8 +6,16 @@
 
 ## Best IPTV
 
+* [7 IPTV Subscription Choices for 2027: Cost per Month, Screens and Trials](best-iptv/iptv-subscription.md)
+* [7 IPTV Free Trial Deals in 2027 and How to Get the Most From Each Hour](best-iptv/iptv-free-trial.md)
+* [7 Best IPTV USA Options for 2027: Locals, Sports, Screens and Cost](best-iptv/best-iptv-usa.md)
+* [7 Best IPTV for Firestick Picks in 2027, With the Right App and Settings](best-iptv/best-iptv-for-firestick.md)
+* [7 IPTV for Sports Choices in 2027: Leagues, 4K Feeds and Game-Day Setup](best-iptv/iptv-for-sports.md)
+* [7 Best IPTV for NBA Options This 2026-27 Season: Blackouts, Networks and Cost](best-iptv/best-iptv-for-nba.md)
+
 ## Guides
 
+* [Kemo IPTV: Official Website, Free Trial, Login, Apps and Channel List](guides/kemo-iptv.md)
 * [KemoIPTV Documentation Hub: Setup, Pricing and Support](guides/kemoiptv-official-documentation-hub-setup-pricing-and-support.md)
 * [KemoIPTV Official Website: How to Recognise the Real Domain](guides/kemoiptv-official-website-how-to-recognise-the-real-domain.md)
 * [KemoIPTV Pricing: Plans, Connections and What to Compare](guides/kemoiptv-pricing-plans-connections-and-what-to-compare.md)
@@ -22,6 +30,10 @@
 * [KemoIPTV Players: TiviMate, IPTV Smarters, M3U and Xtream Codes](guides/kemoiptv-players-tivimate-iptv-smarters-m3u-and-xtream-codes.md)
 * [Account Safety](guides/account-safety.md)
 * [README](guides/readme.md)
+* [Xtream Codes Login: What It Is and How to Add It to Any IPTV Player](guides/xtream-codes.md)
+* [IPTV Not Working? Find the Cause and Fix It on Firestick, Smart TV or Android](guides/iptv-not-working.md)
+* [IPTV Buffering: Why It Happens and the Fix for Each of the 6 Causes](guides/iptv-buffering.md)
+* [IPTV vs Cable TV: Which One Fits Your Home, Budget and Viewing Habits](guides/iptv-vs-cable.md)
 
 ## Help
 
