@@ -80,7 +80,7 @@ Velora4K advertises 4K channels and 4-day catch-up with a 7-day money-back guara
 
 **Verdict:** fits a fan with one to three TVs.
 
-[Check Velora4K →](https://velora4k.com/iptv-subscription-plans/)
+[Check Velora4K →](https://velora4k.com/)
 
 ### 3. RobotIPTV
 
@@ -90,7 +90,7 @@ RobotIPTV has a dedicated NBA page and a $5 three-day trial that can cover a ful
 
 **Verdict:** good for testing several game nights.
 
-[Check RobotIPTV NBA →](https://robotiptv.com/iptv-nba/)
+[Check RobotIPTV →](https://robotiptv.com/)
 
 ### 4. Zorba IPTV
 
@@ -100,7 +100,7 @@ Zorba IPTV offers 7-day catch-up on 500+ channels, handy when games end after mi
 
 **Verdict:** for fans who watch the next morning.
 
-[Check Zorba IPTV →](https://zorbaiptvpro.com/iptv-subscription-price/)
+[Check Zorba IPTV →](https://zorbaiptvpro.com/)
 
 ### 5. MomIPTV
 
@@ -110,7 +110,7 @@ MomIPTV sells a $14 month, useful for following the playoffs only.
 
 **Verdict:** a playoff-only choice.
 
-[Check MomIPTV →](https://momiptvv.shop/pricing/)
+[Check MomIPTV →](https://momiptvv.shop/)
 
 ### 6. NBA League Pass
 
@@ -120,7 +120,7 @@ NBA League Pass is the league's own service for out-of-market games: $16.99 a mo
 
 **Verdict:** the official add-on for fans of a team outside their market.
 
-[Check NBA League Pass →](https://www.nba.com/league-pass)
+[Check NBA League Pass →](https://www.nba.com/)
 
 ### 7. YouTube TV
 

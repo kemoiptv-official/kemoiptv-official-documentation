@@ -89,7 +89,7 @@ Velora4K advertises 4K streams, a free IBO Player Pro license and a 7-day money-
 
 **Verdict:** fits 4K Max owners with up to three sticks.
 
-[Check Velora4K →](https://velora4k.com/iptv-subscription-plans/)
+[Check Velora4K →](https://velora4k.com/)
 
 ### 3. RobotIPTV
 
@@ -99,7 +99,7 @@ RobotIPTV publishes a long list of Firestick articles, from app picks to fixing 
 
 **Verdict:** helpful for first-time Firestick users.
 
-[Check RobotIPTV for Firestick →](https://robotiptv.com/best-iptv-for-firestick/)
+[Check RobotIPTV →](https://robotiptv.com/)
 
 ### 4. Zorba IPTV
 
@@ -109,7 +109,7 @@ Zorba IPTV has its own best-IPTV-for-Firestick and TiviMate-on-Firestick posts a
 
 **Verdict:** for viewers who rely on catch-up.
 
-[Check Zorba IPTV →](https://zorbaiptvpro.com/iptv-subscription-price/)
+[Check Zorba IPTV →](https://zorbaiptvpro.com/)
 
 ### 5. MomIPTV
 
@@ -119,7 +119,7 @@ MomIPTV offers a single paid month at $14 after its 24-hour trial.
 
 **Verdict:** a cheap way to keep testing on a stick.
 
-[Check MomIPTV →](https://momiptvv.shop/pricing/)
+[Check MomIPTV →](https://momiptvv.shop/)
 
 ### 6. Sling TV
 

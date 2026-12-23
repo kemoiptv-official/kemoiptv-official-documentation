@@ -89,7 +89,7 @@ Velora4K advertises 4K sports, 4-day catch-up and a 7-day money-back guarantee.
 
 **Verdict:** good for a sports fan with up to three TVs.
 
-[Check Velora4K →](https://velora4k.com/iptv-subscription-plans/)
+[Check Velora4K →](https://velora4k.com/)
 
 ### 3. RobotIPTV
 
@@ -99,7 +99,7 @@ RobotIPTV runs dedicated pages for sports, NBA, NFL, NHL and UFC viewers, and se
 
 **Verdict:** a natural fit if you want to test a full NFL weekend.
 
-[Check RobotIPTV sports →](https://robotiptv.com/best-iptv-for-sports/)
+[Check RobotIPTV →](https://robotiptv.com/)
 
 ### 4. Zorba IPTV
 
@@ -109,7 +109,7 @@ Zorba IPTV offers 7-day catch-up on 500+ channels and a Premier League article o
 
 **Verdict:** for viewers who watch games after the fact.
 
-[Check Zorba IPTV →](https://zorbaiptvpro.com/iptv-subscription-price/)
+[Check Zorba IPTV →](https://zorbaiptvpro.com/)
 
 ### 5. MomIPTV
 
@@ -119,7 +119,7 @@ MomIPTV sells a $14 single month, useful for a short tournament.
 
 **Verdict:** for a one-month tournament window.
 
-[Check MomIPTV →](https://momiptvv.shop/pricing/)
+[Check MomIPTV →](https://momiptvv.shop/)
 
 ### 6. Fubo
 

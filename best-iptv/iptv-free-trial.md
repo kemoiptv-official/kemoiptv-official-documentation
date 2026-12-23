@@ -85,7 +85,7 @@ Velora4K activates a 24-hour trial on WhatsApp with its full channel list and 4K
 
 **Verdict:** good if a money-back safety net after the trial matters to you.
 
-[Check the Velora4K trial →](https://velora4k.com/usa-free-trial-iptv/)
+[Check Velora4K →](https://velora4k.com/)
 
 ### 3. RobotIPTV: 24 hours free or 72 hours for $5
 
@@ -95,7 +95,7 @@ RobotIPTV gives a choice: a free day or a paid three-day pass for $5.
 
 **Verdict:** a smart pick if you want to test across a Saturday and Sunday.
 
-[Check RobotIPTV trials →](https://robotiptv.com/iptv-free-trial/)
+[Check RobotIPTV →](https://robotiptv.com/)
 
 ### 4. Zorba IPTV: 24 hours, no card
 
@@ -105,7 +105,7 @@ Zorba IPTV sends a 24-hour login by WhatsApp or through its form, with the full 
 
 **Verdict:** worth it if catch-up is how you watch.
 
-[Check the Zorba IPTV trial →](https://zorbaiptvpro.com/iptv-free-trial/)
+[Check Zorba IPTV →](https://zorbaiptvpro.com/)
 
 ### 5. MomIPTV: 24 hours, no card
 
@@ -115,7 +115,7 @@ MomIPTV runs a 24-hour free trial and is the only service here that then sells a
 
 **Verdict:** a low-risk route from free trial to a one-month test.
 
-[Check the MomIPTV trial →](https://momiptvv.shop/free-trial/)
+[Check MomIPTV →](https://momiptvv.shop/)
 
 ### 6. Fubo: multi-day trial with a card
 
