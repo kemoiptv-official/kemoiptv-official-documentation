@@ -88,7 +88,7 @@ KemoIPTV streams 22,000+ live channels and 120,000+ movies and series, with a st
 
 **Verdict:** our pick for US families who want many screens and a long free test. Check your city's locals during the trial.
 
-[Check KemoIPTV →](https://kemoiptvv.com/)
+[Check KemoIPTV →](https://kemoiptvv.com/buy-iptv-subscription/)
 
 ### 2. Velora4K
 
@@ -98,7 +98,7 @@ Velora4K advertises 25,000+ channels and 150,000+ movies and series with 4K, and
 
 **Verdict:** a solid best IPTV USA choice for one to three TVs.
 
-[Check Velora4K →](https://velora4k.com/)
+[Check Velora4K →](https://velora4k.com/iptv-subscription-plans/)
 
 ### 3. RobotIPTV
 
@@ -108,7 +108,7 @@ RobotIPTV has a dedicated USA page and advertises 25,000+ channels with antifree
 
 **Verdict:** good for sports-first US viewers.
 
-[Check RobotIPTV →](https://robotiptv.com/)
+[Check RobotIPTV USA →](https://robotiptv.com/best-iptv-usa/)
 
 ### 4. Zorba IPTV
 
@@ -118,7 +118,7 @@ Zorba IPTV lists 26,000+ channels from 115+ countries and 7-day catch-up on 500+
 
 **Verdict:** best for catch-up habits.
 
-[Check Zorba IPTV →](https://zorbaiptvpro.com/)
+[Check Zorba IPTV →](https://zorbaiptvpro.com/iptv-subscription-price/)
 
 ### 5. MomIPTV
 
@@ -128,7 +128,7 @@ MomIPTV is the only one with a single-month plan ($14) and advertises up to 45 d
 
 **Verdict:** a low-commitment start.
 
-[Check MomIPTV →](https://momiptvv.shop/)
+[Check MomIPTV →](https://momiptvv.shop/pricing/)
 
 ### 6. YouTube TV
 

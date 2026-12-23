@@ -89,7 +89,7 @@ KemoIPTV sells an IPTV subscription for the USA, Canada, the UK and Australia wi
 
 **Verdict:** the best fit if you want a long free test and plan to run several TVs at once. Start with the [KemoIPTV free trial](https://kemoiptvv.com/iptv-free-trial/), then read the [refund policy](https://kemoiptvv.com/refund-policy/) before you order.
 
-[Check KemoIPTV →](https://kemoiptvv.com/)
+[Check KemoIPTV plans →](https://kemoiptvv.com/buy-iptv-subscription/)
 
 ### 2. Velora4K
 
@@ -103,7 +103,7 @@ Velora4K advertises 25,000+ channels, 150,000+ movies and series and 4K quality,
 
 **Verdict:** a good pick for one to three TVs if a money-back promise matters most to you.
 
-[Check Velora4K →](https://velora4k.com/)
+[Check Velora4K →](https://velora4k.com/iptv-subscription-plans/)
 
 ### 3. RobotIPTV
 
@@ -117,7 +117,7 @@ RobotIPTV advertises 25,000+ live channels and 150,000+ titles with antifreeze t
 
 **Verdict:** fits buyers who want three days of testing and do not mind paying $5 for it.
 
-[Check RobotIPTV →](https://robotiptv.com/)
+[Check RobotIPTV →](https://robotiptv.com/iptv-subscription/)
 
 ### 4. Zorba IPTV
 
@@ -131,7 +131,7 @@ Zorba IPTV lists 26,000+ channels and 100,000+ films and series, with 7-day catc
 
 **Verdict:** worth a look if catch-up TV is how you watch.
 
-[Check Zorba IPTV →](https://zorbaiptvpro.com/)
+[Check Zorba IPTV →](https://zorbaiptvpro.com/iptv-subscription-price/)
 
 ### 5. MomIPTV
 
@@ -145,7 +145,7 @@ MomIPTV is the only service here with a 1-month plan ($14 for one device). It ad
 
 **Verdict:** the low-commitment choice for a single TV.
 
-[Check MomIPTV →](https://momiptvv.shop/)
+[Check MomIPTV →](https://momiptvv.shop/pricing/)
 
 ### 6. YouTube TV
 
