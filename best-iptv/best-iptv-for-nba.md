@@ -70,7 +70,7 @@ KemoIPTV's channel list includes NBA TV, ESPN and ESPN2 (in 4K), TNT, ABC, CBS, 
 
 **Verdict:** our pick as the best IPTV for NBA if you watch national games, NBA TV and Canadian coverage on more than one TV.
 
-[Check KemoIPTV →](https://kemoiptvv.com/buy-iptv-subscription/)
+[Check KemoIPTV →](https://kemoiptvv.com/)
 
 ### 2. Velora4K
 

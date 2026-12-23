@@ -89,7 +89,7 @@ KemoIPTV sells an IPTV subscription for the USA, Canada, the UK and Australia wi
 
 **Verdict:** the best fit if you want a long free test and plan to run several TVs at once. Start with the [KemoIPTV free trial](https://kemoiptvv.com/iptv-free-trial/), then read the [refund policy](https://kemoiptvv.com/refund-policy/) before you order.
 
-[Check KemoIPTV plans →](https://kemoiptvv.com/buy-iptv-subscription/)
+[Check KemoIPTV →](https://kemoiptvv.com/)
 
 ### 2. Velora4K
 

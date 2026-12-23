@@ -88,7 +88,7 @@ KemoIPTV streams 22,000+ live channels and 120,000+ movies and series, with a st
 
 **Verdict:** our pick for US families who want many screens and a long free test. Check your city's locals during the trial.
 
-[Check KemoIPTV →](https://kemoiptvv.com/buy-iptv-subscription/)
+[Check KemoIPTV →](https://kemoiptvv.com/)
 
 ### 2. Velora4K
 

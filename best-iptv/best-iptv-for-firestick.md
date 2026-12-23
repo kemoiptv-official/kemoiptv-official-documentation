@@ -79,7 +79,7 @@ KemoIPTV runs on Firestick through TiviMate or IPTV Smarters Pro using an Xtream
 
 **Verdict:** our pick as the best IPTV for Firestick if you want to test on the stick itself for a day and a half before paying.
 
-[Check KemoIPTV →](https://kemoiptvv.com/buy-iptv-subscription/)
+[Check KemoIPTV →](https://kemoiptvv.com/)
 
 ### 2. Velora4K
 

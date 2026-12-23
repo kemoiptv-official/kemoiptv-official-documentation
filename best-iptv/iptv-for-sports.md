@@ -79,7 +79,7 @@ KemoIPTV's channel list groups 23 sports categories, including Sky Sports Main E
 
 **Verdict:** our pick for fans who follow leagues on both sides of the Atlantic. Run the trial on a real game day.
 
-[Check KemoIPTV →](https://kemoiptvv.com/buy-iptv-subscription/)
+[Check KemoIPTV →](https://kemoiptvv.com/)
 
 ### 2. Velora4K
 
